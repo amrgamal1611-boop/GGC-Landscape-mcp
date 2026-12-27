@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 - 2026-12-27
+The tool, the setup file and the guide now carry the project name, GGC-Landscape-mcp. The setup updates an
+earlier version in place and replaces its old entry in Claude Desktop.
+
 ## 0.1.1 - 2026-12-27
 Correct Arabic text direction in the Windows setup window. No stray apostrophe in empty BOQ notes.
 Illustrated install guide in Arabic and English.

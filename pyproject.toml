@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "villa-landscape-mcp"
-version = "0.1.1"
+version = "0.1.2"
 description = "MCP server for villas, palaces and small gardens: concept layout, landscape, irrigation, cooling and electrical loads, MEP and finishes BOQ, country pricing (Arabic/English)"
 readme = "README.md"
 requires-python = ">=3.10"
