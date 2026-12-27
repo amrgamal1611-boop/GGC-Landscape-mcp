@@ -90,7 +90,7 @@ WR = {"readOnlyHint": False, "destructiveHint": False, "idempotentHint": True, "
 @mcp.tool(name="villa_about", annotations={"readOnlyHint": True, "openWorldHint": True})
 def about(check_update: bool = True) -> dict[str, Any]:
     """Version, owner and licence of this tool, and whether a newer release is available. Sends no project data."""
-    out = dict(name="Villa & Landscape MCP", version=metadata.version("villa-landscape-mcp"), owner="Gulf Gardens Company", contact="info@ggc-contracting.com",
+    out = dict(name="GGC-Landscape-mcp", version=metadata.version("villa-landscape-mcp"), owner="Gulf Gardens Company", contact="info@ggc-contracting.com",
                licence="PolyForm Perimeter 1.0.1 (free to use in your projects; not for a competing product)")
     if check_update and REPOSITORY:
         try:

@@ -9,7 +9,7 @@ from openpyxl.utils import get_column_letter
 
 from . import blocks
 
-CREDIT = "Made with Villa & Landscape MCP by Gulf Gardens Company | concept only, not for construction"
+CREDIT = "Made with GGC-Landscape-mcp by Gulf Gardens Company | concept only, not for construction"
 COMPANY = os.environ.get("VILLA_MCP_COMPANY", "")  # the user's own company, shown on their files
 FILL = {"lawn": "#A9CF8B", "planting": "#5F9259", "paving_stone": "#DCCFB8", "paving_interlock": "#CDC6BE", "artificial_grass": "#C7DE9F"}
 ACI = {"lawn": 82, "planting": 94, "paving_stone": 33, "paving_interlock": 9, "artificial_grass": 62}
