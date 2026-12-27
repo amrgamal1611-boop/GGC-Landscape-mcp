@@ -1,0 +1,337 @@
+{
+ "checked": "2026-12-27",
+ "note": "Product families named by the makers, for selection only. Not an endorsement by, or affiliation with, Hunter Industries or Rain Bird. Confirm model, pressure, flow and local availability in the current datasheet before design or purchase.",
+ "sources": {
+  "Hunter": [
+   "https://www.hunterirrigation.com/en-metric/products",
+   "https://redesign.hunterindustries.com/sites/default/files/Hunter_Catalog_EM.pdf"
+  ],
+  "Rain Bird": [
+   "https://cdn.shopify.com/s/files/1/0868/4535/8370/files/2024-4-10-D42265-Selection_Guide_eng_d8d60850-2b76-41f3-ad28-dc88e2f56bf8.pdf",
+   "https://rainbird.com/sites/default/files/media/documents/2023-05/2023-05-10_residential_irrigation_brochure-do_not_print.pdf",
+   "https://rainbird.com/media/4219"
+  ]
+ },
+ "products": [
+  {
+   "brand": "Hunter",
+   "kind": "spray_body",
+   "model": "Pro-Spray (PRS30, PRS40)",
+   "use_ar": "جسم رشاش سبراي، بنسخ منظمة للضغط",
+   "block": "VL_SPRAY"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "spray_body",
+   "model": "PS Ultra",
+   "use_ar": "جسم رشاش سبراي سكني",
+   "block": "VL_SPRAY"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "nozzle",
+   "model": "Pro Adjustable / Pro Fixed",
+   "use_ar": "نوزل سبراي بزاوية متغيرة أو ثابتة",
+   "block": "VL_SPRAY"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "rotary_nozzle",
+   "model": "MP Rotator MP1000",
+   "use_ar": "نوزل دوّار، مدى 2.5 إلى 4.5 م",
+   "block": "VL_ROTARY",
+   "radius_m": [
+    2.5,
+    4.5
+   ],
+   "performance": [
+    {
+     "arc": 90,
+     "bar": 2.8,
+     "radius_m": 4.1,
+     "flow_m3h": 0.05
+    },
+    {
+     "arc": 180,
+     "bar": 2.8,
+     "radius_m": 4.1,
+     "flow_m3h": 0.1
+    },
+    {
+     "arc": 270,
+     "bar": 2.8,
+     "radius_m": 4.1,
+     "flow_m3h": 0.14
+    },
+    {
+     "arc": 360,
+     "bar": 2.8,
+     "radius_m": 4.1,
+     "flow_m3h": 0.19
+    }
+   ],
+   "performance_source": "https://hunterirrigation.com/sites/default/files/CA-Cutsheet-MP-Rotator-EM.pdf"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "rotary_nozzle",
+   "model": "MP Rotator MP2000",
+   "use_ar": "نوزل دوّار، مدى 4.0 إلى 6.4 م",
+   "block": "VL_ROTARY",
+   "radius_m": [
+    4.0,
+    6.4
+   ],
+   "performance": [
+    {
+     "arc": 360,
+     "bar": 2.8,
+     "radius_m": 5.8,
+     "flow_m3h": 0.34
+    }
+   ],
+   "performance_source": "https://cdn.shopify.com/s/files/1/0074/5324/5504/files/Rotator_Design_Guide.pdf"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "rotary_nozzle",
+   "model": "MP Rotator MP3000",
+   "use_ar": "نوزل دوّار، مدى 6.7 إلى 9.1 م",
+   "block": "VL_ROTARY",
+   "radius_m": [
+    6.7,
+    9.1
+   ],
+   "performance": [
+    {
+     "arc": 360,
+     "bar": 2.8,
+     "radius_m": 9.1,
+     "flow_m3h": 0.84
+    }
+   ],
+   "performance_source": "https://cdn.shopify.com/s/files/1/0074/5324/5504/files/Rotator_Design_Guide.pdf"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "rotor",
+   "model": "PGP / PGP Ultra",
+   "use_ar": "رشاش روتور للمسطحات",
+   "block": "VL_ROTOR"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "rotor",
+   "model": "I-20",
+   "use_ar": "رشاش روتور للمسطحات",
+   "block": "VL_ROTOR"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "dripline",
+   "model": "HDL (HDL-CV, HDL-PC, HDL-R, HDL-COP)",
+   "use_ar": "خرطوم تنقيط",
+   "block": "VL_DRIPPER"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "drip_kit",
+   "model": "PCZ",
+   "use_ar": "طقم تحكم لمنطقة تنقيط",
+   "block": "VL_DRIP_KIT"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "valve",
+   "model": "PGV",
+   "use_ar": "محبس كهربائي بلاستيك 1 إلى 2 بوصة",
+   "block": "VL_VALVE"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "valve",
+   "model": "ICV",
+   "use_ar": "محبس كهربائي",
+   "block": "VL_VALVE"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "valve",
+   "model": "IBV",
+   "use_ar": "محبس كهربائي",
+   "block": "VL_VALVE"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "quick_coupler",
+   "model": "Quick Couplers",
+   "use_ar": "محابس سريعة",
+   "block": "VL_QUICK_COUPLER"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "battery_controller",
+   "model": "NODE / NODE-BT",
+   "use_ar": "كنترولر بطارية داخل غرفة المحبس",
+   "block": "VL_NODE"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "battery_controller",
+   "model": "BTT",
+   "use_ar": "مؤقت حنفية يعمل بالبطارية",
+   "block": "VL_NODE"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "controller",
+   "model": "X-Core / X2",
+   "use_ar": "كنترولر",
+   "block": "VL_CONTROLLER"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "controller",
+   "model": "Pro-C",
+   "use_ar": "كنترولر",
+   "block": "VL_CONTROLLER"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "controller",
+   "model": "ICC2 / ACC2",
+   "use_ar": "كنترولر للمشاريع، بنظام ديكودر أيضًا",
+   "block": "VL_CONTROLLER"
+  },
+  {
+   "brand": "Hunter",
+   "kind": "decoder",
+   "model": "EZ Decoder System",
+   "use_ar": "نظام ديكودر",
+   "block": "VL_DECODER"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "spray_body",
+   "model": "1800 Series (1802, 1804, 1806, 1812, PRS, SAM)",
+   "use_ar": "جسم رشاش سبراي",
+   "block": "VL_SPRAY"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "spray_body",
+   "model": "RD1800",
+   "use_ar": "جسم رشاش سبراي",
+   "block": "VL_SPRAY"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "nozzle",
+   "model": "HE-VAN, VAN, MPR, U-Series",
+   "use_ar": "نوزل سبراي",
+   "block": "VL_SPRAY"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "rotary_nozzle",
+   "model": "R-VAN",
+   "use_ar": "نوزل دوّار",
+   "block": "VL_ROTARY"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "rotor",
+   "model": "5000 Series (5000 PRS)",
+   "use_ar": "رشاش روتور للمسطحات",
+   "block": "VL_ROTOR"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "rotor",
+   "model": "Falcon 6504, 8005",
+   "use_ar": "رشاش روتور للمساحات الكبيرة",
+   "block": "VL_ROTOR"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "root_watering",
+   "model": "RWS Root Watering Series",
+   "use_ar": "ري جذور الأشجار",
+   "block": "VL_BUBBLER"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "dripline",
+   "model": "XFCV / XFS-CV",
+   "use_ar": "خرطوم تنقيط بمحبس عدم رجوع، سطحي أو مدفون",
+   "block": "VL_DRIPPER"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "drip_kit",
+   "model": "Control Zone Kits",
+   "use_ar": "طقم تحكم لمنطقة تنقيط",
+   "block": "VL_DRIP_KIT"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "valve",
+   "model": "DV / DVF, HV / HVF",
+   "use_ar": "محبس كهربائي سكني",
+   "block": "VL_VALVE"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "valve",
+   "model": "LFV",
+   "use_ar": "محبس للتصرف القليل",
+   "block": "VL_VALVE",
+   "flow_m3h": [
+    0.045,
+    1.8
+   ]
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "valve",
+   "model": "ASVF",
+   "use_ar": "محبس كهربائي بمانع ارتداد",
+   "block": "VL_VALVE"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "controller",
+   "model": "RC2 / ESP-TM2",
+   "use_ar": "كنترولر سكني",
+   "block": "VL_CONTROLLER"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "controller",
+   "model": "ESP-ME3",
+   "use_ar": "كنترولر",
+   "block": "VL_CONTROLLER"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "controller",
+   "model": "ESP-LXME2 / LXD / LX-IVM",
+   "use_ar": "كنترولر للمشاريع",
+   "block": "VL_CONTROLLER"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "battery_controller",
+   "model": "ESP-9V / TBOS-BT",
+   "use_ar": "كنترولر بطارية",
+   "block": "VL_NODE"
+  },
+  {
+   "brand": "Rain Bird",
+   "kind": "sensor",
+   "model": "WR2 / RSD",
+   "use_ar": "حساس مطر",
+   "block": "VL_RAIN_SENSOR"
+  }
+ ]
+}
