@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>دليل استخدام Villa & Landscape MCP</title>
-<meta name="claude:search" content="Arabic user guide for Villa & Landscape MCP by Gulf Gardens Company: a tool that lets an AI assistant design, calculate and price villas, palaces and small gardens. Covers installation, first project, materials, pricing, Google Maps, CAD, updates, rights and engineer training. Dark green and gold.">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>دليل استخدام GGC-Landscape-mcp</title>
+<meta name="claude:search" content="Arabic user guide for GGC-Landscape-mcp by Gulf Gardens Company: a tool that lets an AI assistant design, calculate and price villas, palaces and small gardens. Covers installation, first project, materials, pricing, Google Maps, CAD, updates, rights and engineer training. Dark green and gold.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -27,12 +27,12 @@ figure{margin:0;background:#fff;border-radius:10px;padding:10px;color:#17251c}fi
 <nav class="scroll"><a href="#install">التثبيت</a><a href="#first">أول مشروع</a><a href="#price">التسعير</a><a href="#map">الخرائط وCAD</a><a href="#limits">الحدود</a><a href="#update">التحديثات</a><a href="#train">التدريب</a><a href="#rights">الحقوق</a></nav>
 <section id="install"><h2>التثبيت على ويندوز في ثلاث خطوات</h2>
 <h3>ثبّت Claude Desktop</h3><p>نزّله من <a href="https://claude.ai/download">claude.ai/download</a> وافتحه مرة واحدة.</p>
-<h3>شغّل ملف التثبيت</h3><p>نزّل <b dir="ltr">Villa-Landscape-MCP-Setup.exe</b> من <a href="https://github.com/amrgamal1611-boop/GGC-Landscape-mcp/releases/latest">صفحة الإصدارات</a> وافتحه، ثم اضغط «تثبيت». لا يحتاج إلى Python ولا إلى صلاحيات مدير.</p><p>الملف غير موقّع رقميًا حتى الآن، لذلك قد يعرض ويندوز تحذير SmartScreen. قارن بصمة SHA-256 بالبصمة المكتوبة في صفحة الإصدار قبل اختيار Run anyway.</p>
-<h3>أعد تشغيل البرنامج وتأكد</h3><p>أغلق Claude Desktop تمامًا ثم افتحه. اكتب بعدها:</p><div class="say">ما إصدار أداة Villa & Landscape، وما الدول المتاحة؟</div><h3>طريقة أخرى للمطورين</h3><p>إذا كان uv وGit مثبتين، فأضف هذا النص من Settings ثم Developer ثم Edit Config بدل ملف التثبيت:</p><div class="code"><button>نسخ</button><pre>{
+<h3>شغّل ملف التثبيت</h3><p>نزّل <b dir="ltr">GGC-Landscape-mcp-Setup.exe</b> من <a href="https://github.com/amrgamal1611-boop/GGC-Landscape-mcp/releases/latest">صفحة الإصدارات</a> وافتحه، ثم اضغط «تثبيت». لا يحتاج إلى Python ولا إلى صلاحيات مدير.</p><p>الملف غير موقّع رقميًا حتى الآن، لذلك قد يعرض ويندوز تحذير SmartScreen. قارن بصمة SHA-256 بالبصمة المكتوبة في صفحة الإصدار قبل اختيار Run anyway.</p>
+<h3>أعد تشغيل البرنامج وتأكد</h3><p>أغلق Claude Desktop تمامًا ثم افتحه. اكتب بعدها:</p><div class="say">ما إصدار أداة GGC-Landscape-mcp، وما الدول المتاحة؟</div><h3>طريقة أخرى للمطورين</h3><p>إذا كان uv وGit مثبتين، فأضف هذا النص من Settings ثم Developer ثم Edit Config بدل ملف التثبيت:</p><div class="code"><button>نسخ</button><pre>{
   "mcpServers": {
-    "villa": {
+    "GGC-Landscape-mcp": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/amrgamal1611-boop/GGC-Landscape-mcp@v0.1.1", "villa-landscape-mcp"]
+      "args": ["--from", "git+https://github.com/amrgamal1611-boop/GGC-Landscape-mcp@v0.1.2", "villa-landscape-mcp"]
     }
   }
 }</pre></div></section>
