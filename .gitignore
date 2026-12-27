@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.venv/
+.venv-build/
+build/
+dist/
+*.spec
+.pytest_cache/
+output/
+# Never commit private commercial rates
+*rates*.csv
+*.private.*
+*.dwg
+blocks/
+*Block_Library*
