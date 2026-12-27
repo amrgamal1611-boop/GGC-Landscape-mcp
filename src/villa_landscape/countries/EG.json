@@ -1,0 +1,36 @@
+{
+ "code": "EG",
+ "name_en": "Egypt",
+ "name_ar": "مصر",
+ "currency": "EGP",
+ "vat_pct": 14,
+ "vat_source": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+ "vat_checked": "2026-12-25",
+ "climate_point": {
+  "city": "Cairo",
+  "lat": 30.0444,
+  "lon": 31.2357
+ },
+ "rate_kind": "sell",
+ "rate_note": "Published retail ranges, not quotations. The sources do not say whether VAT is included, so VAT is added on top.",
+ "rates": [
+  {
+   "code": "TURF_NATURAL",
+   "low": 80,
+   "high": 200,
+   "source": "https://mdsportgrass.com/ (natural grass suppliers in Egypt, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Installed including preparation"
+  },
+  {
+   "code": "IRR_SPRAY_SYSTEM",
+   "low": 150,
+   "high": 300,
+   "source": "https://mdsportgrass.com/ (natural grass suppliers in Egypt, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Fully automatic sprinkler network"
+  }
+ ],
+ "outdoor_design_c": 41,
+ "coastal": false
+}

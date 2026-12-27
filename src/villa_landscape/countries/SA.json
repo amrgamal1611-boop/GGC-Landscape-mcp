@@ -1,0 +1,174 @@
+{
+ "code": "SA",
+ "name_en": "Saudi Arabia",
+ "name_ar": "السعودية",
+ "currency": "SAR",
+ "vat_pct": 15,
+ "vat_source": "https://www.khaleejtimes.com/gcc-vat-overhaul-set-to-tighten-cross-border-trade-raise-compliance-stakes",
+ "vat_checked": "2026-12-25",
+ "climate_point": {
+  "city": "Riyadh",
+  "lat": 24.7136,
+  "lon": 46.6753
+ },
+ "rate_kind": "sell",
+ "rate_note": "Published retail ranges, not quotations. The sources do not say whether VAT is included, so VAT is added on top.",
+ "rates": [
+  {
+   "code": "TURF_NATURAL",
+   "low": 25,
+   "high": 45,
+   "source": "https://tnsyqhadaiq.com/asaar-hadaiq.html",
+   "checked": "2026-12-25",
+   "scope": "Riyadh retail; soil preparation and base fertiliser included"
+  },
+  {
+   "code": "GRASS_ARTIFICIAL",
+   "low": 35,
+   "high": 45,
+   "source": "https://tnsyqhadaiq.com/asaar-hadaiq.html",
+   "checked": "2026-12-25",
+   "scope": "Riyadh retail; economy 20-25 mm with base"
+  },
+  {
+   "code": "IRR_DRIP_SYSTEM",
+   "low": 20,
+   "high": 40,
+   "source": "https://tnsyqhadaiq.com/asaar-hadaiq.html",
+   "checked": "2026-12-25",
+   "scope": "Riyadh retail; lines and drippers"
+  },
+  {
+   "code": "IRR_SPRAY_SYSTEM",
+   "low": 24,
+   "high": 63,
+   "source": "https://ruhgarden.com/",
+   "checked": "2026-12-25",
+   "scope": "Riyadh retail; automatic sprinklers with timer (search-index copy of the page)"
+  },
+  {
+   "code": "PAVING_STONE",
+   "low": 120,
+   "high": 300,
+   "source": "https://tnsyqhadaiq.com/asaar-hadaiq.html",
+   "checked": "2026-12-25",
+   "scope": "Riyadh retail; prepared, laid and fixed"
+  },
+  {
+   "code": "LIGHT_POINT",
+   "low": 150,
+   "high": 400,
+   "source": "https://tnsyqhadaiq.com/asaar-hadaiq.html",
+   "checked": "2026-12-25",
+   "scope": "Riyadh retail; spike or bollard with wiring"
+  },
+  {
+   "code": "TREE_SMALL",
+   "low": 100,
+   "high": 500,
+   "source": "https://arabs-services.com/",
+   "checked": "2026-12-25",
+   "scope": "Nursery price; planting may be extra"
+  },
+  {
+   "code": "BUILDING_VILLA",
+   "low": 4100,
+   "high": 4800,
+   "source": "Knight Frank 2026, reported by https://www.zawya.com/",
+   "checked": "2026-12-25",
+   "scope": "Standard villa, average construction cost"
+  },
+  {
+   "code": "BUILDING_LUXURY",
+   "low": 6000,
+   "high": 8700,
+   "source": "Knight Frank 2026, reported by https://www.zawya.com/",
+   "checked": "2026-12-25",
+   "scope": "High-end villa, average construction cost"
+  },
+  {
+   "code": "SHELL",
+   "low": 500,
+   "high": 950,
+   "source": "https://sa.aqar.fm/ (500-650) and https://beconstruction.com.sa/ (650-950)",
+   "checked": "2026-12-25",
+   "scope": "Shell with materials; one Jeddah source quotes 1,000-1,400"
+  },
+  {
+   "code": "TILE_CERAMIC",
+   "low": 60,
+   "high": 120,
+   "source": "https://masaratdecor.sa/ (finishing cost guide, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Local tiles; installation not stated"
+  },
+  {
+   "code": "TILE_PORCELAIN",
+   "low": 70,
+   "high": 250,
+   "source": "https://hqassim.com/ (material price guide, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Probably material only; installation not stated"
+  },
+  {
+   "code": "MARBLE",
+   "low": 250,
+   "high": 900,
+   "source": "https://hqassim.com/ (material price guide, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Probably material only; installation not stated"
+  },
+  {
+   "code": "PAINT_INTERIOR",
+   "low": 25,
+   "high": 60,
+   "source": "https://masaratdecor.sa/ (finishing cost guide, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Three coats"
+  },
+  {
+   "code": "GYPSUM_FLAT",
+   "low": 40,
+   "high": 80,
+   "source": "https://masaratdecor.sa/ (finishing cost guide, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Flat ceiling"
+  },
+  {
+   "code": "DOOR_VENEER",
+   "low": 800,
+   "high": 3500,
+   "source": "https://masaratdecor.sa/ (finishing cost guide, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Interior door, supply and install"
+  },
+  {
+   "code": "KITCHEN_CABINETS",
+   "low": 15000,
+   "high": 60000,
+   "source": "https://masaratdecor.sa/ (finishing cost guide, 2026)",
+   "checked": "2026-12-25",
+   "scope": "Full kitchen without appliances"
+  },
+  {
+   "code": "AC_SPLIT_18",
+   "low": 1737,
+   "high": 3779,
+   "source": "https://baiteltakief.com/ and https://www.almanea.sa/",
+   "checked": "2026-12-25",
+   "scope": "Shop price with basic installation; no pipe extension",
+   "vat_included": true
+  },
+  {
+   "code": "AC_SPLIT_24",
+   "low": 2053,
+   "high": 2548,
+   "source": "https://baiteltakief.com/ and https://river.sa/",
+   "checked": "2026-12-25",
+   "scope": "Shop price with basic installation; economy brands",
+   "vat_included": true
+  }
+ ],
+ "outdoor_design_c": 46,
+ "coastal": false
+}

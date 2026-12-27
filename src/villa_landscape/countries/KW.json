@@ -1,0 +1,19 @@
+{
+ "code": "KW",
+ "name_en": "Kuwait",
+ "name_ar": "الكويت",
+ "currency": "KWD",
+ "vat_pct": 0,
+ "vat_source": "https://www.khaleejtimes.com/gcc-vat-overhaul-set-to-tighten-cross-border-trade-raise-compliance-stakes",
+ "vat_checked": "2026-12-25",
+ "climate_point": {
+  "city": "Kuwait City",
+  "lat": 29.3759,
+  "lon": 47.9774
+ },
+ "rate_kind": "sell",
+ "rate_note": "Published retail ranges, not quotations. The sources do not say whether VAT is included, so VAT is added on top.",
+ "rates": [],
+ "outdoor_design_c": 46,
+ "coastal": true
+}

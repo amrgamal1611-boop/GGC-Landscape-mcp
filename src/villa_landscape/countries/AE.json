@@ -1,0 +1,100 @@
+{
+ "code": "AE",
+ "name_en": "United Arab Emirates",
+ "name_ar": "الإمارات",
+ "currency": "AED",
+ "vat_pct": 5,
+ "vat_source": "https://www.khaleejtimes.com/gcc-vat-overhaul-set-to-tighten-cross-border-trade-raise-compliance-stakes",
+ "vat_checked": "2026-12-25",
+ "climate_point": {
+  "city": "Dubai",
+  "lat": 25.2048,
+  "lon": 55.2708
+ },
+ "rate_kind": "sell",
+ "rate_note": "Published retail ranges, not quotations. The sources do not say whether VAT is included, so VAT is added on top.",
+ "rates": [
+  {
+   "code": "TURF_NATURAL",
+   "low": 25,
+   "high": 60,
+   "source": "https://dfloorlandscaping.com/landscaping-cost-in-dubai-2026/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail; laid"
+  },
+  {
+   "code": "GRASS_ARTIFICIAL",
+   "low": 60,
+   "high": 150,
+   "source": "https://dfloorlandscaping.com/landscaping-cost-in-dubai-2026/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail; installed"
+  },
+  {
+   "code": "PLANTING_BED",
+   "low": 60,
+   "high": 250,
+   "source": "https://dfloorlandscaping.com/landscaping-cost-in-dubai-2026/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail; planting beds"
+  },
+  {
+   "code": "PAVING_INTERLOCK",
+   "low": 90,
+   "high": 180,
+   "source": "https://dfloorlandscaping.com/landscaping-cost-in-dubai-2026/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail"
+  },
+  {
+   "code": "PAVING_STONE",
+   "low": 300,
+   "high": 800,
+   "source": "https://dfloorlandscaping.com/landscaping-cost-in-dubai-2026/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail; natural stone"
+  },
+  {
+   "code": "IRR_DRIP_SYSTEM",
+   "low": 15,
+   "high": 30,
+   "source": "https://homezy.co/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail"
+  },
+  {
+   "code": "IRR_SPRAY_SYSTEM",
+   "low": 25,
+   "high": 50,
+   "source": "https://homezy.co/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail"
+  },
+  {
+   "code": "LIGHT_POINT",
+   "low": 150,
+   "high": 650,
+   "source": "https://revivehub.ae/top-landscaping-projects-dubai-2025-26/",
+   "checked": "2026-12-25",
+   "scope": "Dubai retail; per point"
+  },
+  {
+   "code": "BUILDING_VILLA",
+   "low": 3770,
+   "high": 5380,
+   "source": "https://yellowpagesae.com/villa-construction-companies-in-dubai/",
+   "checked": "2026-12-25",
+   "scope": "Dubai, standard finish"
+  },
+  {
+   "code": "BUILDING_LUXURY",
+   "low": 9150,
+   "high": 12920,
+   "source": "https://yellowpagesae.com/villa-construction-companies-in-dubai/",
+   "checked": "2026-12-25",
+   "scope": "Dubai, luxury finish"
+  }
+ ],
+ "outdoor_design_c": 46,
+ "coastal": true
+}
