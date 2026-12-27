@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>دليل استخدام Villa & Landscape MCP</title>
+<meta name="claude:search" content="Arabic user guide for Villa & Landscape MCP by Gulf Gardens Company: a tool that lets an AI assistant design, calculate and price villas, palaces and small gardens. Covers installation, first project, materials, pricing, Google Maps, CAD, updates, rights and engineer training. Dark green and gold.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1f15);--ink:light-dark(#17251c,#eef2ea);--soft:light-dark(#f5f1e8,#183222);--gold:light-dark(#80602a,#c8a96e);--line:light-dark(#ddd3bd,#2f4d3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 Cairo,Tahoma,sans-serif;overflow-x:clip}
+section{padding:56px max(16px,calc(50vw - 560px))}.soft{background:var(--soft)}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.35;margin:0 0 20px;font-weight:800}h3{margin:0 0 6px;font-size:18px;color:var(--gold)}p{margin:0 0 12px;max-width:68ch}
+a{color:var(--gold)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.code{position:relative;direction:ltr;text-align:left;background:#12301f;color:#f5f1e8;border-radius:10px;margin:12px 0 22px}pre{margin:0;padding:52px 16px 16px;overflow-x:auto;font:14px/1.6 Consolas,monospace}
+.code button{position:absolute;right:8px;top:4px;min-height:44px;padding:0 14px;background:none;border:0;color:#c8a96e;font:600 14px Cairo;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #c8a96e;outline-offset:2px}
+.say{background:var(--soft);border-radius:14px;padding:14px 18px;margin:0 0 12px;max-width:72ch}.soft .say{background:var(--bg)}
+.grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>header{background:#1b4d2e;color:#fff;padding:36px max(16px,calc(50vw - 560px)) 44px;display:grid;gap:32px;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+header img.l{width:190px;display:block;margin-bottom:22px}h1{font-size:clamp(32px,5vw,50px);line-height:1.25;margin:0 0 14px;font-weight:800}header p{font-size:18px;color:#f5f1e8}header a{color:#e3c58d}
+figure{margin:0;background:#fff;border-radius:10px;padding:10px;color:#17251c}figure img{width:100%;display:block}figcaption{font-size:13px;padding:6px 4px 0}
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr)}}nav{background:#133a22;display:flex;gap:22px;padding:0 max(16px,calc(50vw - 560px))}nav a{color:#f5f1e8;text-decoration:none;flex:none;line-height:48px}</style>
+<header><div><img class="l" src="logo.png" alt="Gulf Gardens Company - A Different Kind of Green"><h1>من قطعة الأرض إلى جدول كميات مسعّر</h1>
+<p>أداة تجعل مساعدك الذكي يصمم الفيلا والحديقة مبدئيًا، ويحسب الري والتكييف والكهرباء، ثم يسعّر المشروع بعد أن تختار الدولة فقط.</p><p><a href="#install">ابدأ بالتثبيت</a></p></div>
+<figure><img src="plan.png" alt="مخطط مبدئي لفيلا 20 في 30 مترًا مع شبكة الري وتوزيع غرف الدورين"><figcaption>ناتج حقيقي من الأداة: فيلا تجريبية 20×30 م، دوران، أربع غرف نوم.</figcaption></figure></header>
+<nav class="scroll"><a href="#install">التثبيت</a><a href="#first">أول مشروع</a><a href="#price">التسعير</a><a href="#map">الخرائط وCAD</a><a href="#limits">الحدود</a><a href="#update">التحديثات</a><a href="#train">التدريب</a><a href="#rights">الحقوق</a></nav>
+<section id="install"><h2>التثبيت على ويندوز في ثلاث خطوات</h2>
+<h3>ثبّت Claude Desktop</h3><p>نزّله من <a href="https://claude.ai/download">claude.ai/download</a> وافتحه مرة واحدة.</p>
+<h3>شغّل ملف التثبيت</h3><p>نزّل <b dir="ltr">Villa-Landscape-MCP-Setup.exe</b> من <a href="https://github.com/amrgamal1611-boop/GGC-Landscape-mcp/releases/latest">صفحة الإصدارات</a> وافتحه، ثم اضغط «تثبيت». لا يحتاج إلى Python ولا إلى صلاحيات مدير.</p><p>الملف غير موقّع رقميًا حتى الآن، لذلك قد يعرض ويندوز تحذير SmartScreen. قارن بصمة SHA-256 بالبصمة المكتوبة في صفحة الإصدار قبل اختيار Run anyway.</p>
+<h3>أعد تشغيل البرنامج وتأكد</h3><p>أغلق Claude Desktop تمامًا ثم افتحه. اكتب بعدها:</p><div class="say">ما إصدار أداة Villa & Landscape، وما الدول المتاحة؟</div><h3>طريقة أخرى للمطورين</h3><p>إذا كان uv وGit مثبتين، فأضف هذا النص من Settings ثم Developer ثم Edit Config بدل ملف التثبيت:</p><div class="code"><button>نسخ</button><pre>{
+  "mcpServers": {
+    "villa": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/amrgamal1611-boop/GGC-Landscape-mcp@v0.1.1", "villa-landscape-mcp"]
+    }
+  }
+}</pre></div></section>
+<section id="first" class="soft"><h2>أول مشروع يبدأ بجملة واحدة</h2>
+<div class="say">صمم فيلا على أرض 20×30 متر في الدمام، دورين وأربع غرف نوم، ارتداد أمامي 6 وخلفي 7 وجانبي 2 متر، و6 أشجار.</div>
+<div class="grid"><div><h3>أوتوماتيك أو بالتفصيل</h3><p>اترك الغرف للأداة، أو اذكر كل غرفة ومساحتها ودورها. اترك 15–20% من كل دور للجدران والممرات.</p></div>
+<div><h3>اختيار المواد</h3><p>سيسألك المساعد: تختار المواد معه، أم يختارها حسب المستوى (اقتصادي، قياسي، فاخر)؟ يمكنك أن تختار بعضها وتترك الباقي.</p></div>
+<div><h3>التعديل</h3><p>اطلب أي تغيير بالكلام. تُعاد الحسابات كلها، ويظهر الفرق في الكميات، وتبقى النسخة السابقة محفوظة.</p></div></div>
+<div class="say">غيّر أرضية المجلس والصالة إلى رخام، وأضف مكتب 12 متر في الدور الأرضي.</div>
+<h3>ما ستجده في مجلد المشروع</h3><p>المجلد villa-landscape-output داخل مجلد المستخدم.</p>
+<table class="t"><tr><td>plan.dxf</td><td>مخطط الموقع والأدوار بالطبقات والبلوكات، يفتح في أوتوكاد</td></tr><tr><td>plan.png</td><td>صورة سريعة للمراجعة</td></tr><tr><td>BOQ_SA_r1.xlsx</td><td>جدول الكميات والأسعار، ومعه المحابس والأحمال والدوائر والكابلات ومصادر الأسعار</td></tr></table></section>
+<section id="price"><h2>اختر الدولة، وراجع البنود غير المسعّرة</h2>
+<div class="say">سعّر المشروع للسعودية.</div>
+<p>النتيجة نطاق من أقل سعر إلى أعلى سعر، ولكل سعر رابط وتاريخ. البند الذي لا يوجد له سعر معلن يظهر UNPRICED ولا يدخل في الإجمالي.</p>
+<div class="scroll"><table><tr><th>الدولة</th><th>العملة</th><th>الضريبة</th><th>أسعار عامة</th></tr><tr><td>السعودية</td><td>SAR</td><td>15%</td><td>19 بندًا</td></tr><tr><td>الإمارات</td><td>AED</td><td>5%</td><td>10 بنود</td></tr><tr><td>مصر</td><td>EGP</td><td>14%</td><td>بندان</td></tr><tr><td>البحرين</td><td>BHD</td><td>10%</td><td>أضف أسعارك</td></tr><tr><td>عُمان</td><td>OMR</td><td>5%</td><td>أضف أسعارك</td></tr><tr><td>قطر والكويت</td><td>QAR، KWD</td><td>لا توجد</td><td>أضف أسعارك</td></tr></table></div>
+<br><h3>استخدم أسعار شركتك</h3><p>اطلب «جهّز لي قالب الأسعار»، واملأ عمودي low وhigh. اكتب sell إن كان السعر شاملًا أرباحك، أو cost إن كان تكلفة، ثم حدد نسبة الربح والمصاريف. الملف يبقى على جهازك.</p>
+<p>المبنى يُسعّر بالمتر المربع حتى تكتمل أسعار كل بنوده. لذلك قد تغيّر المادة وتتغير الكميات بينما يبقى الإجمالي كما هو.</p></section>
+<section id="map" class="soft"><h2>ضع المخطط على خرائط جوجل وافتحه في CAD</h2><div class="grid">
+<div><h3>خرائط جوجل</h3><p>أرسل رابط الموقع الكامل أو الإحداثيات، واتجاه الأرض من الشارع إلى الخلف. الروابط المختصرة لا تعمل. اختر ألوان map للخريطة العادية أو satellite لصور الأقمار.</p><p>افتح google.com/maps/d، وأنشئ خريطة، ثم اختر Import وحدد ملف KMZ.</p></div>
+<div><h3>أوتوكاد وسكتش أب وريفيت</h3><p>ثبّت <a href="https://github.com/ayoubmep/omnibridge-mcp">OmniBridge MCP</a> على الجهاز نفسه، ثم اطلب «ارسم المشروع في أوتوكاد». اعمل دائمًا على ملف جديد أو نسخة.</p></div>
+<div><h3>بلوكات شركتك</h3><p>احفظ مكتبتك بصيغة DXF بالأسماء التي تظهر عند طلب «قائمة البلوكات»، وضع مسارها في المتغير VILLA_MCP_BLOCKS.</p></div></div></section>
+<section id="limits"><h2>ما الذي يجب أن يراجعه المهندس</h2><p><strong>الناتج مبدئي، ولا يصلح للتنفيذ أو الترخيص أو التقديم في مناقصة دون مراجعة مختص.</strong></p>
+<table><tr><td>المعماري</td><td>توزيع مساحات فقط، دون سلالم وممرات مصممة أو تحقق من اشتراطات البلدية</td></tr><tr><td>الإنشائي</td><td>لا يوجد تصميم إنشائي</td></tr><tr><td>التكييف</td><td>تقدير لذروة الحمل. حدد درجة الحرارة والرطوبة لمدينتك، خصوصًا المدن الساحلية</td></tr><tr><td>الكهرباء</td><td>راجع الكابلات والقواطع حسب الكود وشركة الكهرباء</td></tr><tr><td>الري</td><td>أدخل بيانات الرشاش والنقاط من نشرة المصنع</td></tr><tr><td>الموقع على الخريطة</td><td>للعرض، وليس رفعًا مساحيًا</td></tr></table></section>
+<section id="update" class="soft"><h2>التحديثات</h2><p>كل إصدار يحمل رقمًا وقائمة بالتغييرات في صفحة Releases. للتحديث، نزّل ملف التثبيت الجديد وشغّله فوق القديم بعد إغلاق Claude Desktop. ملفات مشاريعك لا تتأثر.</p>
+<p>القادم: تجربة حية داخل برامج CAD، ثم استيراد الأراضي غير المنتظمة من DXF وتوسيع الأسعار، ثم حمل تكييف ساعي ومسابح ومظلات.</p></section>
+<section id="train"><h2>تدريب المهندسين: خمس جلسات، كل جلسة ساعتان</h2><table><tr><td>البداية</td><td>التثبيت وطريقة الطلب ومقارنة نسختين من مشروع</td></tr><tr><td>اللاندسكيب والري</td><td>المحابس وفواقد الضغط والمضخة، مع مراجعة ماسورة يدويًا</td></tr><tr><td>التكييف والكهرباء</td><td>حمل غرفة وكابل واحد يدويًا، ومقارنة الرياض بالدمام</td></tr><tr><td>الكميات والتسعير</td><td>المواد وملف الأسعار الخاص وإغلاق البنود غير المسعّرة</td></tr><tr><td>الإخراج</td><td>الخرائط والبلوكات وCAD ومشروع التخرج</td></tr></table><p>للاستفسار عن المواعيد: info@ggc-contracting.com</p></section>
+<section id="rights" style="background:#1b4d2e;color:#f5f1e8"><h2>الحقوق</h2><p>© 2026 Gulf Gardens Company. الاستخدام مجاني، ويشمل مشاريعك التجارية، بترخيص PolyForm Perimeter 1.0.1. لا يجوز تقديم منتج منافس مبني على الأداة، ولا استخدام اسم الشركة أو شعارها على نسخة معدلة.</p><p>المخططات والجداول التي تنتجها ملك لك.</p></section>
+<script>{document.querySelectorAll('.code button').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.nextElementSibling.textContent);b.textContent='تم النسخ'}catch{b.textContent='حدد النص وانسخه'}setTimeout(()=>b.textContent='نسخ',2000)}))}</script></body></html>
