@@ -1,11 +1,11 @@
-# Villa & Landscape MCP
+# GGC-Landscape-mcp
 
 **by Gulf Gardens Company** · أداة مجانية الاستخدام للمهندسين والمقاولين
 
 An MCP server for **villas, palaces and small gardens**. Give your AI assistant a plot and a country; it returns a concept layout,
 irrigation network, cooling and electrical loads, a bilingual BOQ and a sourced price range. The AI holds the conversation; tested code does the arithmetic.
 
-خادم MCP متخصص في **الفيلات والقصور والحدائق الصغيرة**: توزيع مبدئي، لاندسكيب، شبكة ري، أحمال تكييف وكهرباء، جداول كميات، وتسعير باختيار الدولة فقط. [الدليل المصور](docs/Install-and-Use-Guide-AR-EN.pdf) · [خطة التدريب](docs/TRAINING_AR.md)
+خادم MCP متخصص في **الفيلات والقصور والحدائق الصغيرة**: توزيع مبدئي، لاندسكيب، شبكة ري، أحمال تكييف وكهرباء، جداول كميات، وتسعير باختيار الدولة فقط. [الدليل المصور](docs/GGC-Landscape-mcp-Guide-AR-EN.pdf) · [خطة التدريب](docs/TRAINING_AR.md)
 
 ![Concept plan · المخطط المبدئي](docs/images/04-plan.png)
 
@@ -13,12 +13,12 @@ irrigation network, cooling and electrical loads, a bilingual BOQ and a sourced 
 
 ## Install on Windows · التثبيت على ويندوز
 
-**Illustrated guide in Arabic and English: [PDF](docs/Install-and-Use-Guide-AR-EN.pdf) · الدليل المصور بالعربية والإنجليزية**
+**Illustrated guide in Arabic and English: [PDF](docs/GGC-Landscape-mcp-Guide-AR-EN.pdf) · الدليل المصور بالعربية والإنجليزية**
 
 | | English | العربية |
 |:-:|---|---|
 | **1** | Install [Claude Desktop](https://claude.ai/download), sign in and open it once. | <div dir="rtl">ثبّت Claude Desktop وسجّل الدخول وافتحه مرة واحدة.</div> |
-| **2** | Download `Villa-Landscape-MCP-Setup.exe` from [Releases](https://github.com/amrgamal1611-boop/GGC-Landscape-mcp/releases/latest). | <div dir="rtl">نزّل ملف التثبيت من صفحة الإصدارات.</div> |
+| **2** | Download `GGC-Landscape-mcp-Setup.exe` from [Releases](https://github.com/amrgamal1611-boop/GGC-Landscape-mcp/releases/latest). | <div dir="rtl">نزّل ملف التثبيت من صفحة الإصدارات.</div> |
 | **3** | If Windows shows a warning, check the file against the SHA-256 on the release page, then choose *More info* and *Run anyway*. The file is not digitally signed yet. | <div dir="rtl">إذا ظهر تحذير من ويندوز فتأكد من مصدر الملف، ثم اختر More info وبعدها Run anyway. الملف غير موقّع رقميًا حتى الآن.</div> |
 | **4** | Press **Install**. No Python or administrator rights are needed. | <div dir="rtl">اضغط «تثبيت». لا تحتاج إلى Python أو صلاحيات المسؤول.</div> |
 | **5** | Quit Claude Desktop from its tray icon, then open it again. | <div dir="rtl">أغلق Claude Desktop من أيقونته بجوار الساعة، ثم افتحه.</div> |
@@ -36,9 +36,9 @@ Needs [uv](https://docs.astral.sh/uv/) and Git. In Claude Desktop: Settings > De
 ```json
 {
   "mcpServers": {
-    "villa": {
+    "GGC-Landscape-mcp": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/amrgamal1611-boop/GGC-Landscape-mcp@v0.1.1", "villa-landscape-mcp"]
+      "args": ["--from", "git+https://github.com/amrgamal1611-boop/GGC-Landscape-mcp@v0.1.2", "villa-landscape-mcp"]
     }
   }
 }
