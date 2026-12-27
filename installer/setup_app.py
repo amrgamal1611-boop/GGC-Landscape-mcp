@@ -1,4 +1,4 @@
-"""Windows installer for Villa & Landscape MCP: copies the server and connects it to Claude Desktop."""
+"""Windows installer for GGC-Landscape-mcp: copies the server and connects it to Claude Desktop."""
 import json
 import os
 import shutil
@@ -7,7 +7,8 @@ import time
 import zipfile
 from pathlib import Path
 
-NAME, KEY, VERSION = "Villa & Landscape MCP", "villa", "0.1.1"
+NAME = KEY = "GGC-Landscape-mcp"
+OLD_KEY, VERSION = "villa", "0.1.2"  # the name in Claude Desktop before 0.1.2
 UNINSTALL_KEY = r"Software\Microsoft\Windows\CurrentVersion\Uninstall\VillaLandscapeMCP"
 CONFIG = "claude_desktop_config.json"
 
@@ -33,12 +34,17 @@ def edit_config(path: Path, entry: dict | None) -> None:
     data = json.loads(text) if text.strip() else {}
     if not isinstance(data, dict) or not isinstance(data.get("mcpServers", {}), dict):
         raise ValueError(f"{path} has an unexpected format. It was left unchanged.")
-    if entry is None and KEY not in data.get("mcpServers", {}):
+    servers = data.get("mcpServers", {})
+    old = servers.get(OLD_KEY)
+    renamed = isinstance(old, dict) and old.get("command") == str(server())  # ours, not another tool called "villa"
+    if entry is None and KEY not in servers and not renamed:
         return
     if path.exists():
         shutil.copy2(path, path.with_name(f"{path.stem}.backup-{time.strftime('%Y%m%d-%H%M%S')}.json"))
+    if renamed:
+        del servers[OLD_KEY]
     if entry is None:
-        del data["mcpServers"][KEY]
+        servers.pop(KEY, None)
     else:
         data.setdefault("mcpServers", {})[KEY] = entry
     tmp = path.with_suffix(".tmp")

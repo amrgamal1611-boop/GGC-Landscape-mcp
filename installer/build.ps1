@@ -1,4 +1,4 @@
-# Builds dist\Villa-Landscape-MCP-Setup.exe. Needs Python 3.12 or newer on Windows. Run from the repository root.
+# Builds dist\GGC-Landscape-mcp-Setup.exe. Needs Python 3.12 or newer on Windows. Run from the repository root.
 $ErrorActionPreference = "Stop"
 if (-not (Test-Path .venv-build)) { python -m venv .venv-build }
 $py = Resolve-Path .venv-build\Scripts\python.exe
@@ -17,6 +17,6 @@ Copy-Item LICENSE.md, NOTICE dist\villa-landscape-mcp\
 Remove-Item build\server.zip -ErrorAction SilentlyContinue
 & $py -c "import shutil; shutil.make_archive('build/server','zip','dist/villa-landscape-mcp')"
 $zip = Resolve-Path build\server.zip
-& $py -m PyInstaller --noconfirm --clean --onefile --windowed --name Villa-Landscape-MCP-Setup --specpath build --workpath build --add-data "$zip;." installer\setup_app.py
+& $py -m PyInstaller --noconfirm --clean --onefile --windowed --name GGC-Landscape-mcp-Setup --specpath build --workpath build --add-data "$zip;." installer\setup_app.py
 if ($LASTEXITCODE) { throw "setup build failed" }
-Get-Item dist\Villa-Landscape-MCP-Setup.exe | Select-Object Name, Length
+Get-Item dist\GGC-Landscape-mcp-Setup.exe | Select-Object Name, Length
