@@ -4,7 +4,7 @@ on:
     tags: ["v*"]
   workflow_dispatch:
     inputs:
-      tag: {description: "Release tag, for example v0.1.0", required: true}
+      tag: {description: "Release tag, for example v0.1.2", required: true}
 permissions:
   contents: write
 jobs:
@@ -20,7 +20,7 @@ jobs:
         shell: pwsh
         env: {GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag || github.ref_name }}"}
         run: |
-          $f = "dist/Villa-Landscape-MCP-Setup.exe"
+          $f = "dist/GGC-Landscape-mcp-Setup.exe"
           $h = (Get-FileHash $f -Algorithm SHA256).Hash.ToLower()
-          "$h  Villa-Landscape-MCP-Setup.exe" | Out-File dist/SHA256.txt -Encoding ascii
-          gh release create $env:TAG $f dist/SHA256.txt --target $env:GITHUB_SHA --title "Villa & Landscape MCP $env:TAG" --notes "Trial release. Windows setup, no Python needed.`n`nSHA-256: ``$h``"
+          "$h  GGC-Landscape-mcp-Setup.exe" | Out-File dist/SHA256.txt -Encoding ascii
+          gh release create $env:TAG $f dist/SHA256.txt --target $env:GITHUB_SHA --title "GGC-Landscape-mcp $env:TAG" --notes "Trial release. Windows setup, no Python needed.`n`nSHA-256: ``$h``"
