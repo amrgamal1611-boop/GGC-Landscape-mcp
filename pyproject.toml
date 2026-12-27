@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "villa-landscape-mcp"
+version = "0.1.1"
+description = "MCP server for villas, palaces and small gardens: concept layout, landscape, irrigation, cooling and electrical loads, MEP and finishes BOQ, country pricing (Arabic/English)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-PolyForm-Perimeter-1.0.1"
+license-files = ["LICENSE.md", "NOTICE"]
+authors = [{name = "Gulf Gardens Company", email = "info@ggc-contracting.com"}]
+keywords = ["mcp", "villa", "landscape", "irrigation", "mep", "boq", "saudi-arabia"]
+dependencies = ["mcp>=2,<3", "ezdxf>=1.3", "openpyxl>=3.1", "matplotlib>=3.8", "httpx>=0.27"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+villa-landscape-mcp = "villa_landscape.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/villa_landscape"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
